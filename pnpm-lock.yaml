@@ -13,7 +13,7 @@ importers:
         version: 1.9.4
       '@types/node':
         specifier: ^22.10.2
-        version: 22.19.1
+        version: 22.20.7
       '@vitest/ui':
         specifier: ^4.0.10
         version: 4.0.10(vitest@4.1.12)
@@ -22,7 +22,7 @@ importers:
         version: 9.2.5
       np:
         specifier: ^9.2.0
-        version: 9.2.0(@types/node@22.19.1)(typescript@5.9.3)
+        version: 9.2.0(@types/node@22.20.7)(typescript@5.9.3)
       serve:
         specifier: ^14.2.4
         version: 14.2.8
@@ -37,13 +37,13 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^7.2.2
-        version: 7.3.8(@types/node@22.19.1)(yaml@2.9.1)
+        version: 7.3.8(@types/node@22.20.7)(yaml@2.9.1)
       vite-plugin-dts:
         specifier: ^4.3.0
-        version: 4.5.4(@types/node@22.19.1)(rollup@4.68.3)(typescript@5.9.3)(vite@7.3.8(@types/node@22.19.1)(yaml@2.9.1))
+        version: 4.5.4(@types/node@22.20.7)(rollup@4.68.3)(typescript@5.9.3)(vite@7.3.8(@types/node@22.20.7)(yaml@2.9.1))
       vitest:
         specifier: ^4.0.10
-        version: 4.1.12(@types/node@22.19.1)(@vitest/ui@4.0.10)(vite@7.3.8(@types/node@22.19.1)(yaml@2.9.1))
+        version: 4.1.12(@types/node@22.20.7)(@vitest/ui@4.0.10)(vite@7.3.8(@types/node@22.20.7)(yaml@2.9.1))
 
 packages:
 
@@ -603,8 +603,8 @@ packages:
   '@types/mdast@4.0.4':
     resolution: {integrity: sha512-kGaNbPh1k7AFzgpud/gMdvIm5xuECykRR+JnWKQno9TAXVa6WIVCGTPvYGekIDL4uwCZQSYbUxNBSb1aUo79oA==}
 
-  '@types/node@22.19.1':
-    resolution: {integrity: sha512-LCCV0HdSZZZb34qifBsyWlUmok6W7ouER+oQIGBScS8EsZsQbrtFTUrDX4hOl+CS6p7cnNC4td+qrSVGSCTUfQ==}
+  '@types/node@22.20.7':
+    resolution: {integrity: sha512-F/Mcc4pD3YwXQCG50hb8BjB5RmrOere6hge7n2XHf0V8tpkZOVEjwYv9Ql7n0MpMn8Bv7+q12P9w6UHsBm0Sfw==}
 
   '@types/normalize-package-data@2.4.4':
     resolution: {integrity: sha512-37i+OaWTh9qeK4LSHPsyRC7NahnGotNuZvjLSgcPzblpHB3rrCJxAOgI5gCdKm7coonsaX1Of0ILiTcnZjbfxA==}
@@ -2907,34 +2907,34 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@inquirer/external-editor@1.0.3(@types/node@22.19.1)':
+  '@inquirer/external-editor@1.0.3(@types/node@22.20.7)':
     dependencies:
       chardet: 2.1.1
       iconv-lite: 0.7.0
     optionalDependencies:
-      '@types/node': 22.19.1
+      '@types/node': 22.20.7
 
   '@inquirer/figures@1.0.15': {}
 
   '@jridgewell/sourcemap-codec@1.5.5': {}
 
-  '@microsoft/api-extractor-model@7.33.16(@types/node@22.19.1)':
+  '@microsoft/api-extractor-model@7.33.16(@types/node@22.20.7)':
     dependencies:
       '@microsoft/tsdoc': 0.17.1
       '@microsoft/tsdoc-config': 0.18.3
-      '@rushstack/node-core-library': 5.25.2(@types/node@22.19.1)
+      '@rushstack/node-core-library': 5.25.2(@types/node@22.20.7)
     transitivePeerDependencies:
       - '@types/node'
 
-  '@microsoft/api-extractor@7.60.1(@types/node@22.19.1)':
+  '@microsoft/api-extractor@7.60.1(@types/node@22.20.7)':
     dependencies:
-      '@microsoft/api-extractor-model': 7.33.16(@types/node@22.19.1)
+      '@microsoft/api-extractor-model': 7.33.16(@types/node@22.20.7)
       '@microsoft/tsdoc': 0.17.1
       '@microsoft/tsdoc-config': 0.18.3
-      '@rushstack/node-core-library': 5.25.2(@types/node@22.19.1)
+      '@rushstack/node-core-library': 5.25.2(@types/node@22.20.7)
       '@rushstack/rig-package': 0.7.4
-      '@rushstack/terminal': 0.24.8(@types/node@22.19.1)
-      '@rushstack/ts-command-line': 5.3.18(@types/node@22.19.1)
+      '@rushstack/terminal': 0.24.8(@types/node@22.20.7)
+      '@rushstack/ts-command-line': 5.3.18(@types/node@22.20.7)
       diff: 8.0.4
       minimatch: 10.2.3
       resolve: 1.22.14
@@ -3065,7 +3065,7 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.68.3':
     optional: true
 
-  '@rushstack/node-core-library@5.25.2(@types/node@22.19.1)':
+  '@rushstack/node-core-library@5.25.2(@types/node@22.20.7)':
     dependencies:
       ajv: 8.20.0
       ajv-draft-04: 1.0.0(ajv@8.20.0)
@@ -3076,28 +3076,28 @@ snapshots:
       resolve: 1.22.14
       semver: 7.7.4
     optionalDependencies:
-      '@types/node': 22.19.1
+      '@types/node': 22.20.7
 
-  '@rushstack/problem-matcher@0.2.1(@types/node@22.19.1)':
+  '@rushstack/problem-matcher@0.2.1(@types/node@22.20.7)':
     optionalDependencies:
-      '@types/node': 22.19.1
+      '@types/node': 22.20.7
 
   '@rushstack/rig-package@0.7.4':
     dependencies:
       jju: 1.4.0
       resolve: 1.22.14
 
-  '@rushstack/terminal@0.24.8(@types/node@22.19.1)':
+  '@rushstack/terminal@0.24.8(@types/node@22.20.7)':
     dependencies:
-      '@rushstack/node-core-library': 5.25.2(@types/node@22.19.1)
-      '@rushstack/problem-matcher': 0.2.1(@types/node@22.19.1)
+      '@rushstack/node-core-library': 5.25.2(@types/node@22.20.7)
+      '@rushstack/problem-matcher': 0.2.1(@types/node@22.20.7)
       supports-color: 8.1.1
     optionalDependencies:
-      '@types/node': 22.19.1
+      '@types/node': 22.20.7
 
-  '@rushstack/ts-command-line@5.3.18(@types/node@22.19.1)':
+  '@rushstack/ts-command-line@5.3.18(@types/node@22.20.7)':
     dependencies:
-      '@rushstack/terminal': 0.24.8(@types/node@22.19.1)
+      '@rushstack/terminal': 0.24.8(@types/node@22.20.7)
       '@types/argparse': 1.0.38
       argparse: 1.0.10
       string-argv: 0.3.2
@@ -3163,7 +3163,7 @@ snapshots:
     dependencies:
       '@types/http-cache-semantics': 4.0.4
       '@types/keyv': 3.1.4
-      '@types/node': 22.19.1
+      '@types/node': 22.20.7
       '@types/responselike': 1.0.3
 
   '@types/chai@5.2.3':
@@ -3183,13 +3183,13 @@ snapshots:
 
   '@types/keyv@3.1.4':
     dependencies:
-      '@types/node': 22.19.1
+      '@types/node': 22.20.7
 
   '@types/mdast@4.0.4':
     dependencies:
       '@types/unist': 3.0.3
 
-  '@types/node@22.19.1':
+  '@types/node@22.20.7':
     dependencies:
       undici-types: 6.21.0
 
@@ -3197,7 +3197,7 @@ snapshots:
 
   '@types/responselike@1.0.3':
     dependencies:
-      '@types/node': 22.19.1
+      '@types/node': 22.20.7
 
   '@types/unist@3.0.3': {}
 
@@ -3212,13 +3212,13 @@ snapshots:
       chai: 6.3.0
       tinyrainbow: 3.2.0
 
-  '@vitest/mocker@4.1.12(vite@7.3.8(@types/node@22.19.1)(yaml@2.9.1))':
+  '@vitest/mocker@4.1.12(vite@7.3.8(@types/node@22.20.7)(yaml@2.9.1))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.3.8(@types/node@22.19.1)(yaml@2.9.1)
+      vite: 7.3.8(@types/node@22.20.7)(yaml@2.9.1)
 
   '@vitest/pretty-format@4.0.10':
     dependencies:
@@ -3251,7 +3251,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.15
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@types/node@22.19.1)(@vitest/ui@4.0.10)(vite@7.3.8(@types/node@22.19.1)(yaml@2.9.1))
+      vitest: 4.1.12(@types/node@22.20.7)(@vitest/ui@4.0.10)(vite@7.3.8(@types/node@22.20.7)(yaml@2.9.1))
 
   '@vitest/utils@4.0.10':
     dependencies:
@@ -4114,9 +4114,9 @@ snapshots:
       strip-ansi: 6.0.1
       through: 2.3.8
 
-  inquirer@9.3.8(@types/node@22.19.1):
+  inquirer@9.3.8(@types/node@22.20.7):
     dependencies:
-      '@inquirer/external-editor': 1.0.3(@types/node@22.19.1)
+      '@inquirer/external-editor': 1.0.3(@types/node@22.20.7)
       '@inquirer/figures': 1.0.15
       ansi-escapes: 4.3.2
       cli-width: 4.1.0
@@ -4469,7 +4469,7 @@ snapshots:
 
   normalize-url@6.1.0: {}
 
-  np@9.2.0(@types/node@22.19.1)(typescript@5.9.3):
+  np@9.2.0(@types/node@22.20.7)(typescript@5.9.3):
     dependencies:
       chalk: 5.6.2
       chalk-template: 1.1.2
@@ -4484,7 +4484,7 @@ snapshots:
       hosted-git-info: 7.0.2
       ignore-walk: 6.0.5
       import-local: 3.2.0
-      inquirer: 9.3.8(@types/node@22.19.1)
+      inquirer: 9.3.8(@types/node@22.20.7)
       is-installed-globally: 1.0.0
       is-interactive: 2.0.0
       is-scoped: 3.0.0
@@ -5252,9 +5252,9 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.3
 
-  vite-plugin-dts@4.5.4(@types/node@22.19.1)(rollup@4.68.3)(typescript@5.9.3)(vite@7.3.8(@types/node@22.19.1)(yaml@2.9.1)):
+  vite-plugin-dts@4.5.4(@types/node@22.20.7)(rollup@4.68.3)(typescript@5.9.3)(vite@7.3.8(@types/node@22.20.7)(yaml@2.9.1)):
     dependencies:
-      '@microsoft/api-extractor': 7.60.1(@types/node@22.19.1)
+      '@microsoft/api-extractor': 7.60.1(@types/node@22.20.7)
       '@rollup/pluginutils': 5.3.0(rollup@4.68.3)
       '@volar/typescript': 2.4.23
       '@vue/language-core': 2.2.0(typescript@5.9.3)
@@ -5265,13 +5265,13 @@ snapshots:
       magic-string: 0.30.21
       typescript: 5.9.3
     optionalDependencies:
-      vite: 7.3.8(@types/node@22.19.1)(yaml@2.9.1)
+      vite: 7.3.8(@types/node@22.20.7)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@types/node'
       - rollup
       - supports-color
 
-  vite@7.3.8(@types/node@22.19.1)(yaml@2.9.1):
+  vite@7.3.8(@types/node@22.20.7)(yaml@2.9.1):
     dependencies:
       esbuild: 0.28.2
       fdir: 6.5.0(picomatch@4.0.7)
@@ -5280,14 +5280,14 @@ snapshots:
       rollup: 4.68.3
       tinyglobby: 0.2.15
     optionalDependencies:
-      '@types/node': 22.19.1
+      '@types/node': 22.20.7
       fsevents: 2.3.3
       yaml: 2.9.1
 
-  vitest@4.1.12(@types/node@22.19.1)(@vitest/ui@4.0.10)(vite@7.3.8(@types/node@22.19.1)(yaml@2.9.1)):
+  vitest@4.1.12(@types/node@22.20.7)(@vitest/ui@4.0.10)(vite@7.3.8(@types/node@22.20.7)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@7.3.8(@types/node@22.19.1)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(vite@7.3.8(@types/node@22.20.7)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -5304,10 +5304,10 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.15
       tinyrainbow: 3.2.0
-      vite: 7.3.8(@types/node@22.19.1)(yaml@2.9.1)
+      vite: 7.3.8(@types/node@22.20.7)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
-      '@types/node': 22.19.1
+      '@types/node': 22.20.7
       '@vitest/ui': 4.0.10(vitest@4.1.12)
     transitivePeerDependencies:
       - msw
