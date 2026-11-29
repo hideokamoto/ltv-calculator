@@ -17,7 +17,9 @@
       }
     }
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "vite build && tsc --emitDeclarationOnly --declaration --outDir dist && cp dist/index.d.ts dist/index.d.mts",
     "tsc": "tsc",
@@ -35,7 +37,9 @@
     "prepublishOnly": "npm run build",
     "release": "np"
   },
-  "keywords": ["ltv"],
+  "keywords": [
+    "ltv"
+  ],
   "homepage": "https://github.com/hideokamoto/ltv-calculator#readme",
   "bugs": {
     "url": "https://github.com/hideokamoto/ltv-calculator/issues"

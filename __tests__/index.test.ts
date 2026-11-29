@@ -2,9 +2,6 @@ import { describe, expect, it } from 'vitest'
 import {
   type CohortDataPoint,
   type CustomerChurnInput,
-  type NRRInput,
-  type RevenueChurnInput,
-  type Subscription,
   calculateARPU,
   calculateARR,
   calculateAverageDuration,
@@ -16,6 +13,9 @@ import {
   calculateMRR,
   calculateNRR,
   calculateRevenueChurnRate,
+  type NRRInput,
+  type RevenueChurnInput,
+  type Subscription,
 } from '../libs/index'
 
 describe('Pure Functions LTV Calculator', () => {
