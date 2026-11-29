@@ -7,14 +7,19 @@
   "types": "dist/index.d.ts",
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.mjs",
-      "require": "./dist/index.js"
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
     }
   },
   "files": ["dist"],
   "scripts": {
-    "build": "vite build && tsc --emitDeclarationOnly --declaration --outDir dist",
+    "build": "vite build && tsc --emitDeclarationOnly --declaration --outDir dist && cp dist/index.d.ts dist/index.d.mts",
     "tsc": "tsc",
     "test": "vitest run",
     "test:watch": "vitest",
@@ -31,6 +36,7 @@
     "release": "np"
   },
   "keywords": ["ltv"],
+  "homepage": "https://github.com/hideokamoto/ltv-calculator#readme",
   "bugs": {
     "url": "https://github.com/hideokamoto/ltv-calculator/issues"
   },
