@@ -6,6 +6,7 @@
     "declaration": true,
     "declarationMap": true,
     "outDir": "./dist",
+    "rootDir": "./libs",
 
     "strict": true,
     "noUnusedLocals": true,
